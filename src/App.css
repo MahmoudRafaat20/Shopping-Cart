@@ -1,0 +1,13 @@
+*{
+    list-style-type: none;
+}
+
+.product{
+    border: 2px solid rgb(50, 58, 210);
+   
+}
+.product img{
+    width: 100%;
+    height: 250px;
+ object-fit: contain;
+}
